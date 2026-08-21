@@ -34,6 +34,15 @@ const TABS = [
 	{ id: 'settings', label: 'Change Password', icon: KeyRound },
 ];
 
+const parseJsonResponse = async (res) => {
+	const text = await res.text();
+	try {
+		return JSON.parse(text);
+	} catch {
+		throw new Error('Server error — API response invalid. Redeploy ke baad try karo.');
+	}
+};
+
 const PasswordInput = ({ value, onChange, placeholder, required, minLength, autoComplete, variant }) => {
 	const [show, setShow] = useState(false);
 
@@ -95,7 +104,9 @@ const Admin = () => {
 				setToken('');
 				throw new Error('Session expired');
 			}
-			return res.json();
+			const data = await parseJsonResponse(res);
+			if (!res.ok) throw new Error(data.error || 'Request failed');
+			return data;
 		},
 		[token]
 	);
@@ -134,7 +145,7 @@ const Admin = () => {
 				headers: { 'Content-Type': 'application/json' },
 				body: JSON.stringify({ adminId, password }),
 			});
-			const data = await res.json();
+			const data = await parseJsonResponse(res);
 			if (!res.ok) throw new Error(data.error || 'Login failed');
 			localStorage.setItem('adminToken', data.token);
 			setToken(data.token);
