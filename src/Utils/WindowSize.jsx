@@ -1,15 +1,18 @@
-import { useLayoutEffect, useState } from "react";
+import { useLayoutEffect, useState } from 'react';
 
-function WindowSize() {
-	const [size, setSize] = useState([0, 0]);
+function useWindowSize() {
+	const [size, setSize] = useState({ width: window.innerWidth, height: window.innerHeight });
+
 	useLayoutEffect(() => {
 		function updateSize() {
-			setSize([window.innerWidth, window.innerHeight]);
+			setSize({ width: window.innerWidth, height: window.innerHeight });
 		}
-		window.addEventListener("resize", updateSize);
+		window.addEventListener('resize', updateSize);
 		updateSize();
-		return () => window.removeEventListener("resize", updateSize);
+		return () => window.removeEventListener('resize', updateSize);
 	}, []);
+
 	return size;
 }
-export default WindowSize;
+
+export default useWindowSize;

@@ -41,7 +41,7 @@ body {
 	max-height: 600px;
 	top: -150px;
 	left: -150px;
-	background: radial-gradient(circle, rgba(102, 126, 234, 1) 0%, transparent 60%);
+	background: radial-gradient(circle, rgba(0, 240, 255, 1) 0%, transparent 60%);
     animation: pulse-opacity 15s ease-in-out infinite;
 }
 
@@ -66,7 +66,7 @@ body {
 	max-width: 600px;
 	transition: all 0.3s ease;
 	text-align: left;
-	border: 1px solid rgba(102, 126, 234, 0.2);
+	border: 1px solid rgba(0, 240, 255, 0.2);
 	transition: all 0.3s ease;
 	backdrop-filter: blur(10px);
 	position: relative;
@@ -104,25 +104,19 @@ body {
 	font-size: clamp(2rem, 6vw, 3.5rem);
 	font-weight: 700;
 	margin: -0.5rem 0 0.5rem;
-	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.nameLetter {
+	display: inline-block;
+	background: linear-gradient(135deg, #00f0ff 0%, #ff6b35 100%);
 	-webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
 	background-clip: text;
-	animation: fadeInUp 0.8s ease-out 0.1s both;
-	position: relative;
-}
-
-.name::after {
-	content: '';
-	position: absolute;
-	bottom: -5px;
-	left: 0;
-	width: 100%;
-	height: 3px;
-	background: linear-gradient(135deg, #667eea, #764ba2);
-	border-radius: 2px;
-	transform: scaleX(0);
-	animation: expandWidth 0.8s ease-out 0.5s forwards;
+	cursor: default;
+	font-family: 'Orbitron', monospace;
 }
 
 .profile {
@@ -165,19 +159,53 @@ body {
 	left: 0;
 	right: 0;
 	bottom: 0;
-	background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+	background: linear-gradient(135deg, rgba(0, 240, 255, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
 	z-index: 1;
 }
 .profileImage {
 	width: clamp(200px, 30vw, 300px);
 	height: clamp(200px, 30vw, 300px);
 	border-radius: 50%;
-	overflow: hidden;
+	overflow: visible;
 	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 	transition: all 0.3s ease;
 	position: relative;
-	animation: fadeInRight 1s ease-out 0.3s both;
 }
+
+.profileGlow {
+	position: absolute;
+	inset: -15px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, rgba(0, 240, 255, 0.4), rgba(118, 75, 162, 0.3));
+	filter: blur(20px);
+	z-index: -1;
+}
+
+.profileImage img {
+	width: 100%;
+	height: 100%;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.scrollIndicator {
+	position: absolute;
+	bottom: 2rem;
+	left: 50%;
+	transform: translateX(-50%);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 2px solid rgba(0, 240, 255, 0.3);
+	background: rgba(0, 240, 255, 0.05);
+	box-shadow: 0 0 20px rgba(0, 240, 255, 0.1);
+	text-decoration: none;
+	z-index: 10;
+}
+
 .profileImage::before {
 	content: '';
 	position: absolute;
@@ -185,16 +213,10 @@ body {
 	left: -2px;
 	right: -2px;
 	bottom: -2px;
-	background: linear-gradient(135deg, #667eea, #764ba2);
+	background: linear-gradient(135deg, #00f0ff, #ff6b35);
 	border-radius: 50%;
 	z-index: -1;
 	animation: rotate 10s linear infinite;
-}
-.profileImage img {
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-	border-radius: 50%;
 }
 
 .techStacks {
@@ -219,15 +241,17 @@ body {
 .heading {
 	font-size: clamp(2rem, 5vw, 3rem);
 	font-weight: 700;
+	font-family: 'Orbitron', monospace;
 	text-align: center;
 	margin-bottom: 1rem;
 	margin-top: 5rem;
 	position: relative;
+	letter-spacing: 0.05em;
 }
 .borderBottom {
 	width: 80px;
 	height: 4px;
-	background: linear-gradient(135deg, #667eea, #764ba2);
+	background: linear-gradient(135deg, #00f0ff, #ff6b35);
 	margin: 0 auto 3rem auto;
 	border-radius: 2px;
 }
@@ -391,7 +415,7 @@ body {
 		left: 0;
 		width: 100%;
 		height: 100%;
-		background: linear-gradient(180deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+		background: linear-gradient(180deg, rgba(0, 240, 255, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
 		z-index: 0;
 		pointer-events: none;
 	}

@@ -1,0 +1,59 @@
+.container {
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	z-index: 0;
+	overflow: hidden;
+	background: radial-gradient(ellipse at 20% 50%, rgba(0, 240, 255, 0.04) 0%, transparent 50%),
+		radial-gradient(ellipse at 80% 20%, rgba(255, 107, 53, 0.04) 0%, transparent 50%),
+		radial-gradient(ellipse at 60% 80%, rgba(176, 38, 255, 0.03) 0%, transparent 50%);
+}
+
+.grid {
+	position: absolute;
+	inset: 0;
+	background-image:
+		linear-gradient(rgba(0, 240, 255, 0.04) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(0, 240, 255, 0.04) 1px, transparent 1px);
+	background-size: 60px 60px;
+	mask-image: radial-gradient(ellipse at center, black 20%, transparent 80%);
+}
+
+.circuitSvg {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.scanLine {
+	position: absolute;
+	left: 0;
+	right: 0;
+	height: 2px;
+	background: linear-gradient(90deg, transparent, #00f0ff, #ff6b35, transparent);
+	box-shadow: 0 0 15px rgba(0, 240, 255, 0.6);
+	opacity: 0.5;
+}
+
+.cornerBot {
+	position: absolute;
+}
+
+.topLeft { top: 12%; left: 5%; }
+.topRight { top: 8%; right: 8%; }
+.bottomLeft { bottom: 15%; left: 8%; }
+.bottomRight { bottom: 10%; right: 5%; }
+
+.hex {
+	position: absolute;
+	width: 30px;
+	height: 30px;
+	border: 1px solid rgba(0, 240, 255, 0.2);
+	clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+@media (max-width: 768px) {
+	.cornerBot { opacity: 0.08 !important; }
+	.cornerBot svg { width: 32px; height: 32px; }
+}

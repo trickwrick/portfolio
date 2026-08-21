@@ -48,7 +48,7 @@
 }
 
 .infoItem:hover {
-	color: #667eea !important;
+	color: #00f0ff !important;
 }
 
 .contactOptions {
@@ -63,7 +63,7 @@
 
 .contactOptions a:hover {
 	transform: translateY(-3px);
-	color: #667eea !important;
+	color: #00f0ff !important;
 }
 
 /* Form Styles */
@@ -99,12 +99,12 @@
 
 .formGroup input:focus,
 .formGroup textarea:focus {
-	border-color: #667eea !important;
-	box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+	border-color: #00f0ff !important;
+	box-shadow: 0 0 0 3px rgba(0, 240, 255, 0.2);
 }
 
 .submitButton {
-	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	background: linear-gradient(135deg, #00f0ff 0%, #764ba2 100%);
 	color: white;
 	border: none;
 	padding: 14px 28px;
@@ -113,19 +113,35 @@
 	font-weight: 600;
 	cursor: pointer;
 	transition: all 0.3s ease;
-	box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+	box-shadow: 0 4px 15px rgba(0, 240, 255, 0.2);
 	align-self: flex-start;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
 }
 
 .submitButton:hover {
 	transform: translateY(-2px);
-	box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+	box-shadow: 0 8px 25px rgba(0, 240, 255, 0.3);
 }
 
 .successMessage {
 	padding: 2rem;
 	border-radius: 8px;
 	text-align: center;
+}
+
+.successIcon {
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, #00f0ff, #764ba2);
+	color: white;
+	font-size: 1.8rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto 1rem;
 }
 
 .successMessage h2 {

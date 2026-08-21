@@ -64,6 +64,13 @@ module.exports = async (req, res) => {
 			console.log('New contact message:', contactData);
 		}
 
+		try {
+			const { saveContact } = require('../server/storage');
+			saveContact(contactData);
+		} catch (e) {
+			console.log('Storage save skipped:', e.message);
+		}
+
 		return res.status(200).json({
 			success: true,
 			message: 'Message sent successfully!',

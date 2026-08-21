@@ -1,0 +1,14 @@
+.container {
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	z-index: 1;
+	overflow: hidden;
+}
+
+.particle {
+	position: absolute;
+	border-radius: 50%;
+	background: linear-gradient(135deg, rgba(0, 240, 255, 0.6), rgba(118, 75, 162, 0.4));
+	filter: blur(1px);
+}

@@ -41,6 +41,16 @@
 	position: relative;
 }
 
+.linkUnderline {
+	position: absolute;
+	bottom: -4px;
+	left: 0;
+	right: 0;
+	height: 2px;
+	background: linear-gradient(135deg, #00f0ff, #764ba2);
+	border-radius: 2px;
+}
+
 .desktopLinks a::after {
 	content: '';
 	position: absolute;
@@ -48,7 +58,7 @@
 	left: 0;
 	width: 0;
 	height: 2px;
-	background: linear-gradient(135deg, #667eea, #764ba2);
+	background: linear-gradient(135deg, #00f0ff, #764ba2);
 	transition: width 0.3s ease;
 }
 
@@ -147,7 +157,7 @@
 }
 
 .mobileLinks a:hover {
-	color: #667eea;
+	color: #00f0ff;
 	transform: scale(1.05);
 }
 

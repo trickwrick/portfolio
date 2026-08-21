@@ -5,6 +5,7 @@
 	display: flex;
 	flex-direction: column;
 	height: 100%;
+	perspective: 1000px;
 }
 
 .card:hover {
@@ -86,7 +87,7 @@
 }
 
 .linkButton:hover {
-	background: rgba(102, 126, 234, 0.1);
+	background: rgba(0, 240, 255, 0.1);
 	transform: translateY(-2px);
 }
 

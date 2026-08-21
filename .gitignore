@@ -16,6 +16,10 @@
 .DS_Store
 .env
 .env.local
+server/data/contacts.json
+server/data/admin.json
+public/uploads/*
+!public/uploads/.gitkeep
 .env.development.local
 .env.test.local
 .env.production.local

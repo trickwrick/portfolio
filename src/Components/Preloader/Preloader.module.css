@@ -1,0 +1,101 @@
+.preloader {
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: #0a0e17;
+	gap: 0.8rem;
+	overflow: hidden;
+}
+
+.grid {
+	position: absolute;
+	inset: 0;
+	background-image:
+		linear-gradient(rgba(0, 240, 255, 0.06) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(0, 240, 255, 0.06) 1px, transparent 1px);
+	background-size: 40px 40px;
+}
+
+.scanLine {
+	position: absolute;
+	left: 0;
+	right: 0;
+	height: 2px;
+	background: linear-gradient(90deg, transparent, #00f0ff, #ff6b35, transparent);
+	box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+}
+
+.botIcon {
+	color: #00f0ff;
+	filter: drop-shadow(0 0 20px rgba(0, 240, 255, 0.5));
+	margin-bottom: 0.5rem;
+}
+
+.title {
+	font-family: 'Orbitron', monospace;
+	font-size: clamp(1.5rem, 4vw, 2.2rem);
+	font-weight: 800;
+	letter-spacing: 0.3em;
+	background: linear-gradient(135deg, #00f0ff, #ff6b35);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+
+.subtitle {
+	font-family: 'Rajdhani', sans-serif;
+	font-size: 0.85rem;
+	color: #ff6b35;
+	letter-spacing: 0.4em;
+	text-transform: uppercase;
+	margin-bottom: 1rem;
+}
+
+.bootLog {
+	font-family: 'Rajdhani', monospace;
+	font-size: 0.8rem;
+	color: #39ff14;
+	min-height: 80px;
+	text-align: left;
+	width: 280px;
+}
+
+.bootLine {
+	margin: 0.2rem 0;
+	opacity: 0.8;
+}
+
+.progressWrap {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	margin-top: 1rem;
+}
+
+.progressBar {
+	width: 220px;
+	height: 4px;
+	background: rgba(0, 240, 255, 0.1);
+	border-radius: 4px;
+	overflow: hidden;
+	border: 1px solid rgba(0, 240, 255, 0.2);
+}
+
+.progressFill {
+	height: 100%;
+	background: linear-gradient(90deg, #00f0ff, #ff6b35);
+	box-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+	transition: width 0.1s ease;
+	border-radius: 4px;
+}
+
+.percent {
+	font-family: 'Orbitron', monospace;
+	font-size: 0.85rem;
+	color: #00f0ff;
+	min-width: 40px;
+}

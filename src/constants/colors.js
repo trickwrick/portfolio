@@ -1,0 +1,16 @@
+export const ROBOT = {
+	cyan: '#00f0ff',
+	cyanDim: '#00f0ff40',
+	orange: '#ff6b35',
+	orangeDim: '#ff6b3540',
+	green: '#39ff14',
+	purple: '#b026ff',
+	dark: '#0a0e17',
+	darkCard: '#0f1624',
+	darkBorder: '#1a2744',
+	silver: '#c0d0e0',
+	gradient: 'linear-gradient(135deg, #00f0ff, #ff6b35)',
+	gradientAlt: 'linear-gradient(135deg, #00f0ff, #b026ff)',
+	glowCyan: '0 0 20px rgba(0, 240, 255, 0.5)',
+	glowOrange: '0 0 20px rgba(255, 107, 53, 0.5)',
+};

@@ -1,32 +1,31 @@
 import React, { createContext, useEffect } from 'react';
 import { theme } from '../constants/themes';
-// import { currentTime } from '../Utils/Time';
 
-// const getTheme = () => {
-// 	const time = currentTime();
-// 	let mode = '';
-// 	if (time > 18 && time < 6.01) {
-// 		mode = 'light';
-// 	} else {
-// 		mode = 'dark';
-// 	}
-// 	return mode;
-// };
-const getMode = JSON.parse(localStorage.getItem('theme')) || 'dark';
-export const ThemeContext = createContext();
+const getStoredMode = () => {
+	try {
+		const stored = localStorage.getItem('theme');
+		if (!stored) return 'dark';
+		const parsed = JSON.parse(stored);
+		return parsed === 'light' || parsed === 'dark' ? parsed : 'dark';
+	} catch {
+		return 'dark';
+	}
+};
+
+export const ThemeContext = createContext(null);
 
 const ThemeContextProvider = ({ children }) => {
-	const [mode, setMode] = React.useState(getMode);
+	const [mode, setMode] = React.useState(getStoredMode);
 
 	const handleMode = () => {
-		setMode(mode === 'dark' ? 'light' : 'dark');
+		setMode((prev) => (prev === 'dark' ? 'light' : 'dark'));
 	};
 
 	useEffect(() => {
 		localStorage.setItem('theme', JSON.stringify(mode));
 	}, [mode]);
 
-	const newTheme = theme[mode];
+	const newTheme = theme[mode] || theme.dark;
 
 	const value = { mode, newTheme, handleMode };
 	return (

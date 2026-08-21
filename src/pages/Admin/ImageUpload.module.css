@@ -1,0 +1,126 @@
+.wrapper {
+	background: #0f1624;
+	border: 1px solid #1a2744;
+	border-radius: 10px;
+	padding: 1rem;
+	grid-column: 1 / -1;
+}
+
+.label {
+	display: block;
+	font-size: 0.8rem;
+	color: #00f0ff;
+	text-transform: uppercase;
+	margin-bottom: 0.75rem;
+}
+
+.preview {
+	margin-bottom: 0.75rem;
+	border-radius: 8px;
+	overflow: hidden;
+	border: 1px solid #1a2744;
+	max-width: 320px;
+}
+
+.preview img {
+	width: 100%;
+	height: auto;
+	display: block;
+	max-height: 180px;
+	object-fit: cover;
+}
+
+.buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 0.75rem;
+}
+
+.uploadBtn,
+.cameraBtn {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.6rem 0.9rem;
+	border-radius: 8px;
+	font-size: 0.9rem;
+	cursor: pointer;
+	border: none;
+}
+
+.uploadBtn {
+	background: rgba(0, 240, 255, 0.12);
+	border: 1px solid rgba(0, 240, 255, 0.35);
+	color: #00f0ff;
+}
+
+.cameraBtn {
+	background: rgba(255, 107, 53, 0.12);
+	border: 1px solid rgba(255, 107, 53, 0.35);
+	color: #ff6b35;
+}
+
+.uploadBtn:disabled,
+.cameraBtn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.hiddenInput {
+	display: none;
+}
+
+.urlRow {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	margin-bottom: 0.4rem;
+}
+
+.urlRow input {
+	flex: 1;
+	padding: 0.6rem 0.75rem;
+	background: #0a0e17;
+	border: 1px solid #1a2744;
+	border-radius: 6px;
+	color: #e8f4ff;
+	font-size: 0.9rem;
+}
+
+.urlRow svg {
+	color: #8ba3bc;
+	flex-shrink: 0;
+}
+
+.hint {
+	font-size: 0.75rem;
+	color: #556677;
+}
+
+.error {
+	color: #ff6b35;
+	font-size: 0.85rem;
+	margin-top: 0.35rem;
+}
+
+.spin {
+	animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+	from { transform: rotate(0deg); }
+	to { transform: rotate(360deg); }
+}
+
+@media (max-width: 480px) {
+	.buttons {
+		flex-direction: column;
+	}
+
+	.uploadBtn,
+	.cameraBtn {
+		width: 100%;
+		justify-content: center;
+	}
+}
