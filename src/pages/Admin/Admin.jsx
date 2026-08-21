@@ -70,7 +70,6 @@ const Admin = () => {
 	const [activeTab, setActiveTab] = useState('dashboard');
 	const [stats, setStats] = useState(null);
 	const [contacts, setContacts] = useState([]);
-	const [portfolio, setPortfolio] = useState(null);
 	const [draft, setDraft] = useState(null);
 	const [loading, setLoading] = useState(false);
 	const [saving, setSaving] = useState(false);
@@ -113,7 +112,6 @@ const Admin = () => {
 			]);
 			setStats(statsData);
 			setContacts(contactsData.contacts || []);
-			setPortfolio(portfolioData.portfolio);
 			setDraft(JSON.parse(JSON.stringify(portfolioData.portfolio)));
 			setAdminInfo(meData.admin);
 		} catch (err) {
@@ -190,7 +188,6 @@ const Admin = () => {
 				method: 'PUT',
 				body: JSON.stringify(draft),
 			});
-			setPortfolio(data.portfolio);
 			setDraft(JSON.parse(JSON.stringify(data.portfolio)));
 			setSaveMsg('Saved! Portfolio site par refresh karo changes dekhne ke liye.');
 			setTimeout(() => setSaveMsg(''), 4000);
