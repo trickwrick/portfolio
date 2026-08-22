@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import styles from "./Home.module.css";
 import Card from "../Card/Card";
@@ -6,7 +6,6 @@ import SideIcons from "../SideIcons/SideIcons";
 import About from "../About/About";
 import TechStacks from "../TechStacks/TechStacks";
 import RobotAvatar from "../RobotAvatar/RobotAvatar";
-import { Button } from "../Button/Button";
 import Contact from "../Contact/Contact";
 import Experiences from "../Experiences/Experiences";
 import { ThemeContext } from "../../ContextProvider/ThemeContext";
@@ -20,9 +19,7 @@ import {
 	slideInRight,
 	slideInTopLeft,
 	slideInBottomRight,
-	slideInBottom,
 	scaleIn,
-	rotateIn,
 	viewportOnce,
 } from "../../Utils/animations";
 
@@ -31,29 +28,13 @@ const Home = () => {
 	const { profile, projects } = portfolio;
 	const { greeting, intro, name: myName, keyStrengths, projectsHeading } = profile;
 
-	const [projectArray, setProjectArray] = useState(projects.slice(0, 3));
 	const { newTheme, mode } = React.useContext(ThemeContext);
-	const [location, setLocation] = useState(0);
 	const { scrollY } = useScroll();
 	const heroOpacity = useTransform(scrollY, [0, 400], [1, 0.2]);
 
 	useEffect(() => {
-		setProjectArray(projects.slice(0, 3));
-	}, [projects]);
-
-	useEffect(() => {
 		document.body.style.backgroundColor = newTheme.background;
 	}, [newTheme]);
-
-	const handleShowMoreBtn = () => {
-		if (projects.length === projectArray.length) {
-			setProjectArray(projects.slice(0, 3));
-			window.scrollTo({ top: location, behavior: "smooth" });
-		} else {
-			setProjectArray(projects);
-			setLocation(window.pageYOffset);
-		}
-	};
 
 	const nameLetters = myName.split("");
 
@@ -135,7 +116,7 @@ const Home = () => {
 				</motion.div>
 
 				<motion.a
-					href="#techStacks"
+					href="#projects"
 					className={styles.scrollIndicator}
 					initial={{ opacity: 0, scale: 0 }}
 					animate={{ opacity: 1, scale: 1, y: [0, 10, 0] }}
@@ -147,6 +128,38 @@ const Home = () => {
 				>
 					<ArrowDown size={22} color={ROBOT.cyan} />
 				</motion.a>
+			</motion.div>
+
+			<motion.div
+				id="projects"
+				className={`${styles.projects} ${styles.projectsTop}`}
+				initial="hidden"
+				whileInView="visible"
+				viewport={viewportOnce}
+				variants={staggerContainer}
+			>
+				<motion.h1
+					style={{ color: newTheme.title }}
+					className={styles.heading}
+					variants={fadeInUp}
+				>
+					{projectsHeading}
+				</motion.h1>
+				<motion.div className={`${styles.borderBottom} ${styles.projectsHeadingLine}`} variants={scaleIn} />
+				<div className={styles.projectsGrid}>
+					{projects.map((item, index) => (
+						<motion.div
+							key={item.title}
+							initial="hidden"
+							whileInView="visible"
+							viewport={viewportOnce}
+							variants={index % 3 === 0 ? slideInLeft : index % 3 === 1 ? fadeInUp : slideInRight}
+							layout
+						>
+							<Card {...item} index={index} />
+						</motion.div>
+					))}
+				</div>
 			</motion.div>
 
 			<motion.div
@@ -179,49 +192,6 @@ const Home = () => {
 				variants={slideInRight}
 			>
 				<Experiences />
-			</motion.div>
-
-			<motion.div
-				id="projects"
-				className={styles.projects}
-				initial="hidden"
-				whileInView="visible"
-				viewport={viewportOnce}
-				variants={slideInBottom}
-			>
-				<motion.h1
-					style={{ color: newTheme.title }}
-					className={styles.heading}
-					variants={rotateIn}
-				>
-					{projectsHeading}
-				</motion.h1>
-				<motion.div className={styles.borderBottom} variants={scaleIn} />
-				<div className={styles.projectsGrid}>
-					{projectArray.map((item, index) => (
-						<motion.div
-							key={item.title}
-							initial="hidden"
-							whileInView="visible"
-							viewport={viewportOnce}
-							variants={index % 3 === 0 ? slideInLeft : index % 3 === 1 ? fadeInUp : slideInRight}
-							layout
-						>
-							<Card {...item} index={index} />
-						</motion.div>
-					))}
-				</div>
-				<motion.div
-					className={styles.showMoreContainer}
-					initial={{ opacity: 0, y: 30 }}
-					whileInView={{ opacity: 1, y: 0 }}
-					viewport={viewportOnce}
-				>
-					<Button
-						text={projects.length !== projectArray.length ? "Show More" : "Show Less"}
-						handleButton={handleShowMoreBtn}
-					/>
-				</motion.div>
 			</motion.div>
 
 			<motion.div

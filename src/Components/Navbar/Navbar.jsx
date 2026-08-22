@@ -23,9 +23,9 @@ const Navbar = () => {
 
 	const navLinks = [
 		{ href: "#home", label: "Home" },
+		{ href: "#projects", label: "Projects" },
 		{ href: "#about", label: "About" },
 		{ href: "#experience", label: "Experience" },
-		{ href: "#projects", label: "Projects" },
 		{ href: "#techStacks", label: "Tech Stack" },
 		{ href: "#contact", label: "Contact" },
 	];

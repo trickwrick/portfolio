@@ -5,7 +5,7 @@
     "intro": "A passionate Full Stack Web Developer who loves building modern, responsive web applications. I specialize in creating clean UI systems, scalable solutions, and turning ideas into real-world digital products.",
     "aboutMe": "I'm Trickwrick, a passionate Full Stack Web Developer who loves turning ideas into real websites and apps. My journey started with curiosity about how the web works, and it grew into a passion for building clean, modern, and user-friendly digital products.\n\nI work with React, JavaScript, Node.js, and MongoDB to build full stack applications. I focus on responsive design, smooth UI, and writing code that is easy to maintain and scale.\n\nI'm always learning new technologies and excited to collaborate on interesting projects. Whether it's a portfolio, business website, or web app — I love bringing creative ideas to life.",
     "keyStrengths": [
-      "4.0+ years of experience",
+      "365+ Satisfied Customers",
       "React, JavaScript, HTML, CSS, Node.js",
       "Responsive & modern UI design",
       "Clean code & fast delivery"
@@ -73,6 +73,118 @@
     }
   ],
   "projects": [
+    {
+      "img": "/ProjectImages/bairaas.png",
+      "title": "Bairaas",
+      "des": "Bairaas is a premium ethnic fashion eCommerce website offering suit sets, dresses, shararas, co-ord sets, and kaftans. Designed with a clean, elegant UI to showcase timeless collections and deliver a smooth online shopping experience.",
+      "demo": "",
+      "live": "",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "img": "/ProjectImages/palsona.png",
+      "title": "Palsona",
+      "des": "Palsona Jewelry is a premium eCommerce website offering elegant brooches, cufflinks, watches, and spiritual jewelry. Built with a refined, modern design to showcase luxury collections and deliver a seamless shopping experience.",
+      "demo": "",
+      "live": "",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "img": "/ProjectImages/earnest-liger.png",
+      "title": "SS Creation",
+      "des": "SS Creation is a modern fashion eCommerce website featuring trending collections, user sign-in, shopping cart, and a vibrant hero design built to deliver a smooth and engaging online shopping experience.",
+      "demo": "",
+      "live": "",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "img": "/ProjectImages/amantranluxury.png",
+      "title": "Amantran Luxury Salon",
+      "des": "Amantran Luxury Salon is a premium salon website featuring services, blog, online booking, and direct WhatsApp & phone contact — designed with a clean, elegant UI to showcase the brand and make appointments effortless.",
+      "demo": "",
+      "live": "",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "img": "/ProjectImages/popatnamkeen.png",
+      "title": "Popat Namkeen",
+      "des": "Popat Namkeen is a vibrant food brand website showcasing premium namkeen and snack products like Lite Chiwda. Built with a clean, colorful design to highlight products, brand story, and deliver an engaging online experience.",
+      "demo": "",
+      "live": "",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "img": "/ProjectImages/anjayfoods.png",
+      "title": "Anjay Foods",
+      "des": "Anjay Foods (Kala Sona) is a premium mustard oil brand website featuring product showcase, shopping cart, user login, and multi-language support — designed to promote pure, quality cooking oil with a clean and trustworthy UI.",
+      "demo": "",
+      "live": "",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "img": "/ProjectImages/mugdog.png",
+      "title": "Mugdog",
+      "des": "Mugdog is a creative eCommerce website offering custom mugs, gifts, and personalized merchandise. Built with a fun, vibrant design featuring seasonal promotions, same-day delivery, and WhatsApp ordering for a seamless shopping experience.",
+      "demo": "",
+      "live": "https://mugdog.in/",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "img": "/ProjectImages/thetshirtshop.png",
+      "title": "The T-Shirt Shop",
+      "des": "The T-Shirt Shop is a modern apparel eCommerce website offering new arrivals, customizable t-shirts, interest-based collections, and store locations — built with a clean, stylish design for a smooth online shopping experience.",
+      "demo": "",
+      "live": "",
+      "gitHub": "",
+      "technologies": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
     {
       "img": "/ProjectImages/taraash-by-birha.png",
       "title": "Taraash By Birha",
@@ -168,20 +280,6 @@
       "live": "https://mandarsatam.github.io/Mailchimp-Clone/",
       "gitHub": "https://github.com/mandarsatam/Mailchimp-Clone",
       "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ]
-    },
-    {
-      "img": "/ProjectImages/bairaas.png",
-      "title": "Bairaas",
-      "des": "Bairaas is a premium ethnic fashion eCommerce website offering suit sets, dresses, shararas, co-ord sets, and kaftans. Designed with a clean, elegant UI to showcase timeless collections and deliver a smooth online shopping experience.",
-      "demo": "",
-      "live": "",
-      "gitHub": "",
-      "technologies": [
-        "React",
         "HTML",
         "CSS",
         "JavaScript"

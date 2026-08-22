@@ -5,8 +5,8 @@ import styles from "./Card.module.css";
 import { Github, ExternalLink as ExternalLinkIcon } from "lucide-react";
 
 const Card = (props) => {
-	const { newTheme, mode } = useContext(ThemeContext);
-	const { img, des, title, live, gitHub, technologies, index = 0 } = props;
+	const { newTheme } = useContext(ThemeContext);
+	const { img, des, title, live, gitHub, index = 0 } = props;
 	const ref = useRef(null);
 
 	const x = useMotionValue(0);
@@ -70,26 +70,6 @@ const Card = (props) => {
 				<p className={styles.description} style={{ color: newTheme.para }}>
 					{des}
 				</p>
-				<div className={styles.techContainer}>
-					{technologies.map((tech, i) => (
-						<motion.span
-							key={tech}
-							className={styles.techChip}
-							initial={{ opacity: 0, scale: 0.8 }}
-							whileInView={{ opacity: 1, scale: 1 }}
-							viewport={{ once: true }}
-							transition={{ delay: i * 0.05 }}
-							whileHover={{ scale: 1.1 }}
-							style={{
-								background: `rgba(0, 240, 255, ${mode === "dark" ? "0.1" : "0.05"})`,
-								border: `1px solid rgba(0, 240, 255, ${mode === "dark" ? "0.2" : "0.1"})`,
-								color: mode === "dark" ? "#00f0ff" : "#0088aa",
-							}}
-						>
-							{tech}
-						</motion.span>
-					))}
-				</div>
 				<div
 					className={styles.linksContainer}
 					style={{ borderTop: `1px solid ${newTheme.line}` }}

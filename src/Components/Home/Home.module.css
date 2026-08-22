@@ -227,6 +227,21 @@ body {
 	position: relative;
 	padding: 100px 2rem 100px;
 }
+
+.projectsTop {
+	margin-top: 0;
+	padding-top: 5rem;
+	z-index: 2;
+}
+
+.projectsTop::before {
+	display: none;
+}
+
+.projectsHeadingLine {
+	position: relative;
+	z-index: 2;
+}
 .projectsGrid {
 	max-width: 1200px;
 	margin: 4rem auto 2rem;
@@ -244,8 +259,9 @@ body {
 	font-family: 'Orbitron', monospace;
 	text-align: center;
 	margin-bottom: 1rem;
-	margin-top: 5rem;
+	margin-top: 0;
 	position: relative;
+	z-index: 2;
 	letter-spacing: 0.05em;
 }
 .borderBottom {

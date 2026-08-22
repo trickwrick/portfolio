@@ -10,22 +10,8 @@ I work with React, JavaScript, Node.js, and MongoDB to build full stack applicat
 
 I'm always learning new technologies and excited to collaborate on interesting projects. Whether it's a portfolio, business website, or web app — I love bringing creative ideas to life.`;
 
-function calculateExperience(startYear = 2022, startMonth = 1) {
-	const startDate = new Date(startYear, startMonth - 1);
-	const now = new Date();
-	let years = now.getFullYear() - startDate.getFullYear();
-	let months = now.getMonth() - startDate.getMonth();
-	if (months < 0) {
-		years--;
-		months += 12;
-	}
-	const decimal = months / 12;
-	const experience = (years + decimal).toFixed(1);
-	return `${experience}+ years of experience`;
-}
-
 export const keyStrengths = [
-	calculateExperience(2022, 1),
+	'365+ Satisfied Customers',
 	'React, JavaScript, HTML, CSS, Node.js',
 	'Responsive & modern UI design',
 	'Clean code & fast delivery'
