@@ -12,7 +12,7 @@ import Experiences from "../Experiences/Experiences";
 import { ThemeContext } from "../../ContextProvider/ThemeContext";
 import { usePortfolio } from "../../ContextProvider/PortfolioContext";
 import { ROBOT } from "../../constants/colors";
-import { Download, CheckCircle, ArrowDown } from "lucide-react";
+import { CheckCircle, ArrowDown } from "lucide-react";
 import {
 	staggerContainer,
 	fadeInUp,
@@ -28,7 +28,7 @@ import {
 
 const Home = () => {
 	const { portfolio } = usePortfolio();
-	const { profile, social, projects } = portfolio;
+	const { profile, projects } = portfolio;
 	const { greeting, intro, name: myName, keyStrengths, projectsHeading } = profile;
 
 	const [projectArray, setProjectArray] = useState(projects.slice(0, 3));
@@ -73,24 +73,6 @@ const Home = () => {
 					variants={slideInLeft}
 				>
 					<RobotAvatar />
-					<motion.div
-						className={styles.resumeButtonContainer}
-						initial={{ opacity: 0, y: 30, x: -20 }}
-						animate={{ opacity: 1, y: 0, x: 0 }}
-						transition={{ delay: 1, type: "spring" }}
-					>
-						<a href={social.resume} target="_blank" rel="noreferrer">
-							<Button
-								text={
-									<span className={styles.resumeBtn}>
-										<span>Download Resume</span>
-										<Download size={16} />
-									</span>
-								}
-								handleButton={() => {}}
-							/>
-						</a>
-					</motion.div>
 				</motion.div>
 
 				<motion.div
