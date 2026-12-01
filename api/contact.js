@@ -31,7 +31,7 @@ module.exports = async (req, res) => {
 		};
 
 		const resendKey = process.env.RESEND_API_KEY;
-		const ownerEmail = process.env.CONTACT_EMAIL || 'trickwrick.dev@gmail.com';
+		const ownerEmail = process.env.CONTACT_EMAIL || 'info@trickwrick.com';
 
 		if (resendKey) {
 			const emailResponse = await fetch('https://api.resend.com/emails', {
